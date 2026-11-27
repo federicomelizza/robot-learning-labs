@@ -82,9 +82,6 @@ The focus of each lab was not only to make the algorithms work, but to run contr
 
 **What I learned.** Sample efficiency and wall-clock efficiency are different things: SAC makes sense when environment samples are expensive (e.g. a real robot), PPO when simulation is cheap. All the explanations I give in the reports are hypotheses consistent with the curves, and I state explicitly where more seeds or tuning would be needed to confirm them.
 
-![PPO vs SAC on ContinuousCartPole](figures/compare_ContinuousCartPole-v0.png)
-![PPO vs SAC on LunarLander](figures/compare_LunarLander-v3.png)
-
 ---
 
 ## About the approach
